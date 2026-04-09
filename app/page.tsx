@@ -30,15 +30,27 @@ export default function Home() {
 
       {/* HERO */}
       <section className="relative flex min-h-[92vh] items-center justify-center overflow-hidden">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="absolute inset-0 h-full w-full object-cover"
-        >
-          <source src="/vid.mp4" type="video/mp4" />
-        </video>
+        {/* Mobile video */}
+<video
+  autoPlay
+  muted
+  loop
+  playsInline
+  className="absolute inset-0 h-full w-full object-cover md:hidden"
+>
+  <source src="/vid-mobile.mp4" type="video/mp4" />
+</video>
+
+{/* Desktop video */}
+<video
+  autoPlay
+  muted
+  loop
+  playsInline
+  className="absolute inset-0 hidden h-full w-full object-cover md:block"
+>
+  <source src="/vid.mp4" type="video/mp4" />
+</video>
 
         <div className="absolute inset-0 bg-black/70"></div>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(236,72,153,0.18),transparent_35%),radial-gradient(circle_at_bottom,rgba(244,114,182,0.14),transparent_30%)]"></div>
